@@ -72,11 +72,6 @@
       <div class="hero-inner">
 
         <div class="hero-content">
-          <div class="hero-eyebrow">
-            <span class="hero-dot" aria-hidden="true"></span>
-            <span class="hero-eyebrow-text mono">zfdang · dantifer</span>
-          </div>
-
           <h1 class="hero-name" id="hero-name">
             Zhengfa <span class="hero-name-accent">DANG</span>
           </h1>
@@ -87,7 +82,7 @@
 
           <p class="hero-bio">
             I lead engineering teams building trusted infrastructure for AI agents.
-            Outside work, I make open-source apps for everyday life — from a lunar calendar to a better way to learn chess.
+            Outside work, I make open-source apps for everyday life — from voice-input tools and a lunar calendar to a better way to learn chess.
           </p>
 
           <div class="hero-ctas">
@@ -188,87 +183,87 @@
       <div class="section-header fade-in">
         <span class="section-label">Featured Work</span>
         <h2 class="section-title" id="projects-title">Useful things, built to last.</h2>
-        <p class="section-sub">Open-source apps for the desktop, the community, and the chess board.</p>
+        <p class="section-sub">Open-source apps for macOS, Windows, and Android — built for daily workflows and everyday life.</p>
       </div>
 
       <div class="projects-grid">
 
-        <!-- Project 1: Chinese Lunar Calendar -->
-        <article class="project-card fade-in stagger-1" aria-labelledby="proj1-title">
-          <div class="project-img-wrap">
-            <a href="https://calendar.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit Chinese Lunar Calendar project">
+        <!-- Project 0a: Remote Buddy -->
+        <article class="project-card fade-in stagger-1" aria-labelledby="proj-remote-buddy-title">
+          <div class="project-img-wrap project-img-icon">
+            <a href="https://remote.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit Remote Buddy project">
               <picture>
-                <source srcset="projects/calendar.webp" type="image/webp">
-                <img src="projects/calendar.jpg" alt="Chinese Lunar Calendar for Mac screenshot" width="878" height="840" loading="lazy" decoding="async">
+                <source srcset="projects/remote-buddy.webp" type="image/webp">
+                <img src="projects/remote-buddy.png" alt="Remote Buddy app icon" width="512" height="512" loading="lazy" decoding="async">
+              </picture>
+            </a>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">macOS / Windows</span>
+              <span class="project-tag">Swift / C#</span>
+              <span class="project-tag">Open Source</span>
+            </div>
+            <h3 class="project-title" id="proj-remote-buddy-title">Remote Buddy</h3>
+            <p class="project-title-zh" lang="zh-CN">遥控搭子 — 蓝牙遥控器无线语音输入</p>
+            <p class="project-summary">Turn a Bluetooth TV remote into a wireless voice-input button and customizable shortcut controller for your computer.</p>
+            <details class="project-details">
+              <summary>Features &amp; details</summary>
+              <p class="project-desc">
+                Native macOS (Swift) and Windows (.NET 10 C#) utility that bridges Bluetooth remotes directly in software without extra USB dongles. Decodes real-time ATVV voice audio into a built-in virtual microphone, triggers your favorite dictation or AI chat app, and supports per-app single, double, and long-press button mappings with zero telemetry.
+              </p>
+              <p class="project-desc-zh" lang="zh-CN">
+                支持 macOS 与 Windows 的纯软件蓝牙遥控器语音输入搭子：无需额外 USB 接收器，实时解码遥控器音频送入虚拟麦克风，无缝联动输入法与 AI 对话应用，支持分应用单击/双击/长按映射，零统计、零录音留存。
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://remote.zfdang.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Remote Buddy website">
+                Visit website
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                </svg>
+              </a>
+              <a href="https://github.com/zfdang/remote-buddy" target="_blank" rel="noopener" class="project-source" aria-label="Remote Buddy source code on GitHub">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 0b: Voice Buddy -->
+        <article class="project-card fade-in stagger-2" aria-labelledby="proj-voice-buddy-title">
+          <div class="project-img-wrap project-img-icon">
+            <a href="https://myvoicebuddy.com/" target="_blank" rel="noopener" aria-label="Visit Voice Buddy project">
+              <picture>
+                <source srcset="projects/voice-buddy.webp" type="image/webp">
+                <img src="projects/voice-buddy.png" alt="Voice Buddy app icon" width="512" height="512" loading="lazy" decoding="async">
               </picture>
             </a>
           </div>
           <div class="project-body">
             <div class="project-tags">
               <span class="project-tag">macOS</span>
-              <span class="project-tag">Objective-C</span>
-              <span class="project-tag">Open Source</span>
+              <span class="project-tag">CoreML / MLX</span>
+              <span class="project-tag">Local AI</span>
             </div>
-            <h3 class="project-title" id="proj1-title">Chinese Lunar Calendar for Mac</h3>
-            <p class="project-title-zh" lang="zh-CN">Mac 状态栏万年历</p>
-            <p class="project-summary">A lunar calendar one click away, with Chinese holidays and personal anniversaries in your Mac menu bar.</p>
+            <h3 class="project-title" id="proj-voice-buddy-title">Voice Buddy</h3>
+            <p class="project-title-zh" lang="zh-CN">语音搭子 — 100% 纯本地 AI 语音输入</p>
+            <p class="project-summary">100% on-device voice dictation and local LLM refinement for Apple Silicon — zero cloud transmission, zero API fees.</p>
             <details class="project-details">
               <summary>Features &amp; details</summary>
               <p class="project-desc">
-                A lightweight macOS menu-bar app that displays a full lunar calendar with traditional Chinese holidays and supports custom personal festivals. Includes keyboard navigation, holiday override updates, and compatibility from OS X 10.8 onwards.
+                MIT-licensed, local-first macOS voice input app powered by Apple Silicon MLX and CoreML. Supports Qwen3-ASR, Whisper Large v3 Turbo, and SenseVoice for offline transcription paired with local Qwen text refinement, side-by-side comparison, password-field protection, and direct cursor insertion across apps.
               </p>
               <p class="project-desc-zh" lang="zh-CN">
-                从状态栏快速弹出含农历及节日的万年历，支持国内假期调整与在线更新，可添加个人农历/公历节日，支持键盘控制。
+                MIT 协议开源、100% 纯端侧运行的 macOS 语音输入与润色工具：本地运行 Qwen3-ASR / Whisper / SenseVoice 语音模型与本地大模型，支持双列对比整理与跨应用光标直入，零数据上云、零录音留存。
               </p>
             </details>
             <div class="project-actions">
-              <a href="https://calendar.zfdang.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Chinese Lunar Calendar website">
+              <a href="https://myvoicebuddy.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Voice Buddy website">
                 Visit website
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
                 </svg>
               </a>
-              <a href="https://github.com/zfdang/chinese-lunar-calendar-for-mac/" target="_blank" rel="noopener" class="project-source" aria-label="Chinese Lunar Calendar source code on GitHub">Source code</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: zSMTH -->
-        <article class="project-card fade-in stagger-2" aria-labelledby="proj2-title">
-          <div class="project-img-wrap">
-            <a href="https://zsmth.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit zSMTH project">
-              <picture>
-                <source srcset="projects/zsmth-android.webp" type="image/webp">
-                <img src="projects/zsmth-android.png" alt="zSMTH Android app screenshot" width="1440" height="2560" loading="lazy" decoding="async">
-              </picture>
-            </a>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="project-tag">Android</span>
-              <span class="project-tag">Java</span>
-              <span class="project-tag">Open Source</span>
-            </div>
-            <h3 class="project-title" id="proj2-title">zSMTH — Android Client for NewSMTH</h3>
-            <p class="project-title-zh" lang="zh-CN">水木社区 BBS 开源 Android 客户端</p>
-            <p class="project-summary">An ad-free home for the NewSMTH community on Android, with rich posts, image browsing, and reply notifications.</p>
-            <details class="project-details">
-              <summary>Features &amp; details</summary>
-              <p class="project-desc">
-                A clean, ad-free Android client for NewSMTH (Tsinghua BBS). Features rich-text post rendering with inline GIFs, full-screen image viewer with EXIF info, Like display, IP geolocation, push notifications for replies and mentions, and board search with partial Chinese matching.
-              </p>
-              <p class="project-desc-zh" lang="zh-CN">
-                无广告、开源的水木社区客户端。支持图文混排、GIF 动画、图片 Exif、IP 来源、消息提醒、版面快速搜索及分享到微信/微博。
-              </p>
-            </details>
-            <div class="project-actions">
-              <a href="https://zsmth.zfdang.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit zSMTH website">
-                Visit website
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                </svg>
-              </a>
-              <a href="https://github.com/zfdang/zSMTH-Android" target="_blank" rel="noopener" class="project-source" aria-label="zSMTH source code on GitHub">Source code</a>
+              <a href="https://github.com/zfdang/voice-buddy" target="_blank" rel="noopener" class="project-source" aria-label="Voice Buddy source code on GitHub">Source code</a>
             </div>
           </div>
         </article>
@@ -313,8 +308,88 @@
           </div>
         </article>
 
-        <!-- Project 4: Chess Fish -->
-        <article class="project-card fade-in stagger-4" aria-labelledby="proj4-title">
+        <!-- Project 4: Chinese Lunar Calendar -->
+        <article class="project-card fade-in stagger-4" aria-labelledby="proj1-title">
+          <div class="project-img-wrap">
+            <a href="https://calendar.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit Chinese Lunar Calendar project">
+              <picture>
+                <source srcset="projects/calendar.webp" type="image/webp">
+                <img src="projects/calendar.jpg" alt="Chinese Lunar Calendar for Mac screenshot" width="878" height="840" loading="lazy" decoding="async">
+              </picture>
+            </a>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">macOS</span>
+              <span class="project-tag">Objective-C</span>
+              <span class="project-tag">Open Source</span>
+            </div>
+            <h3 class="project-title" id="proj1-title">Chinese Lunar Calendar for Mac</h3>
+            <p class="project-title-zh" lang="zh-CN">Mac 状态栏万年历</p>
+            <p class="project-summary">A lunar calendar one click away, with Chinese holidays and personal anniversaries in your Mac menu bar.</p>
+            <details class="project-details">
+              <summary>Features &amp; details</summary>
+              <p class="project-desc">
+                A lightweight macOS menu-bar app that displays a full lunar calendar with traditional Chinese holidays and supports custom personal festivals. Includes keyboard navigation, holiday override updates, and compatibility from OS X 10.8 onwards.
+              </p>
+              <p class="project-desc-zh" lang="zh-CN">
+                从状态栏快速弹出含农历及节日的万年历，支持国内假期调整与在线更新，可添加个人农历/公历节日，支持键盘控制。
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://calendar.zfdang.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit Chinese Lunar Calendar website">
+                Visit website
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                </svg>
+              </a>
+              <a href="https://github.com/zfdang/chinese-lunar-calendar-for-mac/" target="_blank" rel="noopener" class="project-source" aria-label="Chinese Lunar Calendar source code on GitHub">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: zSMTH -->
+        <article class="project-card fade-in stagger-1" aria-labelledby="proj2-title">
+          <div class="project-img-wrap">
+            <a href="https://zsmth.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit zSMTH project">
+              <picture>
+                <source srcset="projects/zsmth-android.webp" type="image/webp">
+                <img src="projects/zsmth-android.png" alt="zSMTH Android app screenshot" width="1440" height="2560" loading="lazy" decoding="async">
+              </picture>
+            </a>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">Android</span>
+              <span class="project-tag">Java</span>
+              <span class="project-tag">Open Source</span>
+            </div>
+            <h3 class="project-title" id="proj2-title">zSMTH — Android Client for NewSMTH</h3>
+            <p class="project-title-zh" lang="zh-CN">水木社区 BBS 开源 Android 客户端</p>
+            <p class="project-summary">An ad-free home for the NewSMTH community on Android, with rich posts, image browsing, and reply notifications.</p>
+            <details class="project-details">
+              <summary>Features &amp; details</summary>
+              <p class="project-desc">
+                A clean, ad-free Android client for NewSMTH (Tsinghua BBS). Features rich-text post rendering with inline GIFs, full-screen image viewer with EXIF info, Like display, IP geolocation, push notifications for replies and mentions, and board search with partial Chinese matching.
+              </p>
+              <p class="project-desc-zh" lang="zh-CN">
+                无广告、开源的水木社区客户端。支持图文混排、GIF 动画、图片 Exif、IP 来源、消息提醒、版面快速搜索及分享到微信/微博。
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://zsmth.zfdang.com/" target="_blank" rel="noopener" class="project-link" aria-label="Visit zSMTH website">
+                Visit website
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                </svg>
+              </a>
+              <a href="https://github.com/zfdang/zSMTH-Android" target="_blank" rel="noopener" class="project-source" aria-label="zSMTH source code on GitHub">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Chess Fish -->
+        <article class="project-card fade-in stagger-2" aria-labelledby="proj4-title">
           <div class="project-img-wrap project-img-icon">
             <a href="https://fish.zfdang.com/" target="_blank" rel="noopener" aria-label="Visit Chess Fish project">
               <picture>
